@@ -20,6 +20,7 @@ cat <<'EOF'
       zsh curl wget vim tree git cmake build-essential pkgconf \
       net-tools network-manager openssh-server rfkill iperf3 \
       usb-modeswitch usbutils pciutils alsa-utils i2c-tools bluez gpiod evtest \
+      lm-sensors glances \
       /tmp/*.deb
   rm -rf /var/lib/apt/lists/* && rm -rf /var/cache/* && rm -f /tmp/*.deb
 
